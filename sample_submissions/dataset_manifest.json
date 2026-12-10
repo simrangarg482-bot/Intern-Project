@@ -1,0 +1,40 @@
+{
+  "note": "Pairs are unordered. Every pair not listed should NOT match. All texts were written with an AI assistant for this project, so the AI labels describe the intended style, not true authorship.",
+  "peer_pairs": [
+    {
+      "a": "report_solar.pdf",
+      "b": "copy_solar.docx",
+      "relation": "exact copy"
+    },
+    {
+      "a": "report_solar.pdf",
+      "b": "pitch_solar.mp4",
+      "relation": "cross-modal reading"
+    },
+    {
+      "a": "strategy_a.docx",
+      "b": "strategy_b.docx",
+      "relation": "paraphrase"
+    }
+  ],
+  "external_matches": [
+    {
+      "document": "essay_tides.pdf",
+      "source": "tidal_energy.txt"
+    }
+  ],
+  "ai_generated": [
+    "ai_essay.docx"
+  ],
+  "unreadable": [
+    "empty.pdf",
+    "silent.mp4"
+  ],
+  "shared_template": [
+    "case_library.pdf",
+    "case_clinic.pdf",
+    "case_transit.pdf",
+    "case_museum.docx",
+    "case_bakery.docx"
+  ]
+}
