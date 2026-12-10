@@ -1,0 +1,1 @@
+"""Multimodal submission integrity checker."""

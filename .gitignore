@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated reports (recreate with run_integrity_check.py)
+/reports/
+
+# Downloaded models
+models/
+.cache/
+
+# Secrets and local settings
+.env
+.claude/
+.vscode/
+
+# Operating system and Office temporary files
+.DS_Store
+Thumbs.db
+~$*

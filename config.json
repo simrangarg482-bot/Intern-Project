@@ -1,0 +1,5 @@
+{
+  "asr_model": "base.en",
+  "semantic_threshold": 0.65,
+  "boilerplate_min_docs": 4
+}
