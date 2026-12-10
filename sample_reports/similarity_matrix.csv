@@ -1,0 +1,16 @@
+document,ai_essay.docx,case_bakery.docx,case_clinic.pdf,case_library.pdf,case_museum.docx,case_transit.pdf,copy_solar.docx,empty.pdf,essay_tides.pdf,pitch_market.mp4,pitch_solar.mp4,report_solar.pdf,silent.mp4,strategy_a.docx,strategy_b.docx
+ai_essay.docx,,,,,,,,,,,,,,,
+case_bakery.docx,,,,,,,,,,,,,,,
+case_clinic.pdf,,,,,,,,,,,,,,,
+case_library.pdf,,,,,,,,,,,,,,,
+case_museum.docx,,,,,,,,,,,,,,,
+case_transit.pdf,,,,,,,,,,,,,,,
+copy_solar.docx,,,,,,,,,,,,1.0,,,
+empty.pdf,,,,,,,,,,,,,,,
+essay_tides.pdf,,,,,,,,,,,,,,,
+pitch_market.mp4,,,,,,,,,,,,,,,
+pitch_solar.mp4,,,,,,,,,,,,0.99,,,
+report_solar.pdf,,,,,,,1.0,,,,0.99,,,,
+silent.mp4,,,,,,,,,,,,,,,
+strategy_a.docx,,,,,,,,,,,,,,,0.78
+strategy_b.docx,,,,,,,,,,,,,,0.78,

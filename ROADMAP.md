@@ -15,7 +15,7 @@ then tick the box. "Drafted" means the code exists but has never been run.
 | 7 | Reports and command line | JSON/Markdown layout, risk levels | integrity/reporter.py, pipeline.py, run_integrity_check.py | Drafted |
 | 8 | Sample dataset | Ground truth and why each file is there | scripts/, reference_corpus/ | 15 files generated and checked. Review, then tick |
 | 9 | Tests and evaluation | Precision, recall, confusion matrix, real failures | tests/, scripts/evaluate.py, evaluation/ | Drafted |
-| 10 | Documentation | README, EVALUATION.md, 10,000 file scaling, AI use disclosure | README.md, EVALUATION.md | Not started |
+| 10 | Documentation | README, EVALUATION.md, 10,000 file scaling, AI use disclosure | README.md, EVALUATION.md | Drafted. Read, correct, then tick |
 | 11 | Submit | Fresh-clone test, public GitHub repository, send the link | - | Not started |
 
 ## Rules for originality

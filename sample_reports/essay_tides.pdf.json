@@ -1,0 +1,36 @@
+{
+  "document_id": "essay_tides.pdf",
+  "status": "analyzed",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 61.6,
+    "ai_generated_probability": 21.8
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "matched_file": "tidal_energy.txt",
+      "similarity_score": 1.0,
+      "match_type": "verbatim",
+      "word_jaccard": 1.0,
+      "edit_similarity": 1.0,
+      "query_passage": "Tidal power converts the movement of the tides into electricity. Because tides are driven by the gravity of the moon and the sun, their timing can be predicted many years in advance. The most common designs are tidal barrages, which hold water behind a wall across an estuary, and tidal stream turbines, which sit in fast currents much like underwater windmills.",
+      "matched_passage": "Tidal power converts the movement of the tides into electricity. Because tides are driven by the gravity of the moon and the sun, their timing can be predicted many years in advance. The most common designs are tidal barrages, which hold water behind a wall across an estuary, and tidal stream turbines, which sit in fast currents much like underwater windmills.",
+      "query_context": "...Riverside Student Challenge For our coastal energy entry we compared three renewable options for the harbour town of Mirapet. Tidal power converts the movement of the tides into electricity. Because tides are driven by the gravity of the moon and the sun, their timing can be predicted many years in advance. The most common designs are tidal barrages, which hold water behind a wall across an estuary, and tidal stream turbines, which sit in fast currents much like underwater windmills. I grew up near that harbour, and the fishermen I spoke with worry mostly about where cables would cross their u...",
+      "location": {
+        "query_page": 1
+      }
+    }
+  ],
+  "boilerplate_sentences": [
+    "Riverside Student Challenge"
+  ],
+  "ai_details": {
+    "probability": 21.8,
+    "perplexity": 85.0,
+    "burstiness": 0.323
+  },
+  "explanations": "1 passage(s) overlap reference sources: tidal_energy.txt. 1 shared template sentence(s) were excluded from the scores. The AI figure is a statistical indicator only and must not be used as proof. Overlap does not show who copied from whom; a reviewer must decide."
+}

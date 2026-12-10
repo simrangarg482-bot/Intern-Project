@@ -1,0 +1,16 @@
+{
+  "document_id": "silent.mp4",
+  "status": "skipped",
+  "total_integrity_risk": "UNSCORED",
+  "scores": {
+    "peer_similarity_percentage": null,
+    "external_similarity_percentage": null,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "boilerplate_sentences": [],
+  "ai_details": null,
+  "explanations": "File was not analyzed: audio track is silent. Please ask for a new copy or review it manually."
+}

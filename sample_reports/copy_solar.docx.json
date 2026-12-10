@@ -1,0 +1,35 @@
+{
+  "document_id": "copy_solar.docx",
+  "status": "analyzed",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 69.4,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 26.9
+  },
+  "peer_matches": [
+    {
+      "matched_file": "report_solar.pdf",
+      "similarity_score": 1.0,
+      "match_type": "verbatim",
+      "word_jaccard": 1.0,
+      "edit_similarity": 1.0,
+      "query_passage": "The village of Kesarpur has about four hundred households and loses grid power for nearly six hours on a normal summer day. Our team proposes a shared solar microgrid that is owned by a local cooperative rather than by an outside company. Each member household buys one share and pays a monthly fee that rises with the number of units it consumes. We surveyed the energy needs of the village in three groups. Homes mostly need lighting, fans and phone charging in the evening. Farm pumps need large amounts of power during daylight, which matches solar output well. The two flour mills sit in the middle and can shift their working hours if the tariff gives them a reason to.",
+      "matched_passage": "The village of Kesarpur has about four hundred households and loses grid power for nearly six hours on a normal summer day. Our team proposes a shared solar microgrid that is owned by a local cooperative rather than by an outside company. Each member household buys one share and pays a monthly fee that rises with the number of units it consumes. We surveyed the energy needs of the village in three groups. Homes mostly need lighting, fans and phone charging in the evening. Farm pumps need large amounts of power during daylight, which matches solar output well. The two flour mills sit in the middle and can shift their working hours if the tariff gives them a reason to.",
+      "query_context": "...The village of Kesarpur has about four hundred households and loses grid power for nearly six hours on a normal summer day. Our team proposes a shared solar microgrid that is owned by a local cooperative rather than by an outside company. Each member household buys one share and pays a monthly fee that rises with the number of units it consumes. We surveyed the energy needs of the village in three groups. Homes mostly need lighting, fans and phone charging in the evening. Farm pumps need large amounts of power during daylight, which matches solar output well. The two flour mills sit in the mid...",
+      "location": {
+        "query_paragraph": 1,
+        "matched_page": 1
+      }
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "boilerplate_sentences": [],
+  "ai_details": {
+    "probability": 26.9,
+    "perplexity": 72.8,
+    "burstiness": 0.231
+  },
+  "explanations": "1 passage(s) overlap other submissions: report_solar.pdf. The AI figure is a statistical indicator only and must not be used as proof. Overlap does not show who copied from whom; a reviewer must decide."
+}

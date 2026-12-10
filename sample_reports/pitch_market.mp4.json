@@ -1,0 +1,21 @@
+{
+  "document_id": "pitch_market.mp4",
+  "status": "analyzed",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "boilerplate_sentences": [],
+  "ai_details": {
+    "probability": null,
+    "perplexity": null,
+    "burstiness": null,
+    "note": "fewer than 50 words; too short to estimate"
+  },
+  "explanations": "No overlapping passages were found. Video text is machine transcribed; check the audio. Overlap does not show who copied from whom; a reviewer must decide."
+}
